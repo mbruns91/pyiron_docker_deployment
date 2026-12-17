@@ -39,6 +39,6 @@ RUN rm -rf /tmp/build
 #    fix-permissions ${HOME} && \
 #    fix-permissions $CONDA_DIR
 
-USER $DOCKER_UID
+USER ${NB_UID}
 
 WORKDIR $HOME
